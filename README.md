@@ -1,6 +1,7 @@
 # Hi, I'm (John Zara) 👋
 
 **(Business Analytics) student · Future data analyst**
+<img width="200" alt="Giants " src="https://github.com/user-attachments/assets/b9b3f630-f90c-42fb-96ff-1fab5216a24d" />
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
