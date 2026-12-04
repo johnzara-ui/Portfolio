@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John Zara | Business Analytics Portfolio</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #f5f7f9; color: #26313d; line-height: 1.6; }
+  header { background: linear-gradient(135deg, #1b2f55, #3a6f9f); color: #fff; padding: 48px 20px; }
+  .hero { max-width: 880px; margin: 0 auto; display: flex; align-items: center; gap: 32px; }
+  .photo { width: 160px; height: 160px; flex-shrink: 0; border-radius: 50%; object-fit: cover; border: 4px solid #b9c9dc; }
+  h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 8px; }
+  .headline { color: #d5e1ee; font-size: 1.1rem; }
+  main { max-width: 880px; margin: 0 auto; padding: 8px 20px 40px; }
+  section { padding-top: 32px; }
+  h2 { color: #1b2f55; font-size: 1.4rem; border-bottom: 2px solid #dde3e9; padding-bottom: 8px; margin-bottom: 16px; }
+  h3 { color: #1b2f55; font-size: 1.05rem; }
+  .card { background: #fff; border-radius: 10px; padding: 20px 24px; margin-bottom: 14px; box-shadow: 0 3px 12px rgba(27,47,85,0.08); }
+  .meta { color: #5d6b79; font-size: 0.92rem; margin-bottom: 8px; }
+  .card ul { padding-left: 20px; }
+  .skills h3 { margin-bottom: 8px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin-bottom: 16px; }
+  .tags li { background: #e4edf6; color: #1b2f55; padding: 6px 14px; border-radius: 999px; font-size: 0.9rem; }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .project { display: block; text-decoration: none; border-top: 4px solid #3a6f9f; }
+  .project:hover { box-shadow: 0 8px 20px rgba(27,47,85,0.18); }
+  .project p { color: #3a6f9f; font-weight: 600; margin-top: 8px; }
+  .button { display: inline-block; background: #2d5c88; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 24px; border-radius: 8px; }
+  @media (max-width: 640px) {
+    .hero { flex-direction: column; text-align: center; gap: 20px; }
+    h1 { font-size: 2.1rem; }
+    .projects { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <img class="photo" src="https://github.com/user-attachments/assets/b9b3f630-f90c-42fb-96ff-1fab5216a24d" alt="Photo of John Zara">
+    <div>
+      <h1>John Zara</h1>
+      <p class="headline">Business Analytics student · Aspiring data analyst</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h2>About Me</h2>
+    <p>I am a Business Analytics student with a FinTech minor at the University of Delaware, graduating in May 2027. My internship experience includes loan servicing and operations at Climb Credit and real estate research at Eminent Property Management. As Director of Finance / Treasurer for Delta Tau Delta, I build Excel financial models for budgeting and receivables tracking.</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Loan Servicing/Operations Intern</h3>
+      <p class="meta">Climb Credit · Manhattan, NY · June 2026 – August 2026</p>
+      <ul>
+        <li>Streamlined data integrity across core spreadsheets, reducing reporting errors and improving data accuracy.</li>
+        <li>Monitored customer payment statuses and communicated with clients to resolve account discrepancies.</li>
+        <li>Audited financial records against internal controls and compliance documentation for annual audit preparation.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Ancillary Income Admin Intern</h3>
+      <p class="meta">Eminent Property Management · Farmingville, NY · June 2025 – August 2025</p>
+      <ul>
+        <li>Researched land properties and performed feasibility assessments to identify growth opportunities.</li>
+        <li>Synthesized market research from leasing representatives to evaluate site viability and expansion potential.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="card">
+      <h3>University of Delaware – Lerner College of Business &amp; Economics</h3>
+      <p class="meta">May 2027</p>
+      <p>Bachelor of Science in Business Analytics, Minor in FinTech</p>
+    </div>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <h3>Languages &amp; Tools</h3>
+    <ul class="tags">
+      <li>SQL</li><li>Python (Pandas, Scikit-Learn)</li><li>R-Studio</li><li>Microsoft Excel</li><li>Jupyter Notebook</li>
+    </ul>
+    <h3>Analytics &amp; Modeling</h3>
+    <ul class="tags">
+      <li>Time Series Forecasting</li><li>Regression Analysis</li><li>Budget Variance Analysis</li><li>Financial Modeling</li>
+    </ul>
+    <h3>Certifications</h3>
+    <ul class="tags">
+      <li>Introduction to AI (IBM)</li><li>AI Fundamentals in Financial Services (Oxford Saïd)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>My Projects</h2>
+    <div class="projects">
+      <a class="card project" href="projects/project-1.html">
+        <h3>My first project</h3>
+        <p>View project →</p>
+      </a>
+      <a class="card project" href="projects/project-2.html">
+        <h3>My second project</h3>
+        <p>View project →</p>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <a class="button" href="https://linkedin.com/in/john-zara">Connect on LinkedIn</a>
+  </section>
+</main>
+
+</body>
+</html>
