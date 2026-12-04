@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Predicting Which Customers Will Leave | John Zara</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #f5f7f9; color: #26313d; line-height: 1.6; }
+  header { background: linear-gradient(135deg, #1b2f55, #3a6f9f); color: #fff; padding: 40px 20px 48px; }
+  .hero { max-width: 880px; margin: 0 auto; }
+  .back { display: inline-block; color: #d5e1ee; text-decoration: none; font-weight: 600; margin-bottom: 20px; }
+  .back:hover { text-decoration: underline; }
+  h1 { font-size: 2.3rem; line-height: 1.2; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 40px; }
+  h2 { color: #1b2f55; font-size: 1.2rem; margin-bottom: 8px; }
+  .card { background: #fff; border-radius: 10px; padding: 20px 24px; margin-bottom: 14px; box-shadow: 0 3px 12px rgba(27,47,85,0.08); }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+  .tags li { background: #e4edf6; color: #1b2f55; padding: 6px 14px; border-radius: 999px; font-size: 0.9rem; }
+  @media (max-width: 640px) {
+    h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <a class="back" href="../index.html">← Back to my portfolio</a>
+    <h1>Predicting Which Customers Will Leave</h1>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <h2>The business question</h2>
+    <p>Which SignalBay Wireless customers are likely to cancel?</p>
+  </section>
+
+  <section class="card">
+    <h2>The data</h2>
+    <p>2,400 practice customers with their contract, monthly charge and support calls.</p>
+  </section>
+
+  <section class="card">
+    <h2>What I did</h2>
+    <p>I trained a decision tree in Python to sort customers into "stay" and "leave".</p>
+  </section>
+
+  <section class="card">
+    <h2>What I found</h2>
+    <p>Customers on month-to-month contracts who call support often are the most likely to leave.</p>
+  </section>
+
+  <section class="card">
+    <h2>Why it matters</h2>
+    <p>The company can call these customers first and fix their problems before they cancel.</p>
+  </section>
+
+  <section class="card">
+    <h2>Tools</h2>
+    <ul class="tags">
+      <li>Python</li>
+      <li>pandas</li>
+      <li>scikit-learn</li>
+    </ul>
+  </section>
+</main>
+
+</body>
+</html>
